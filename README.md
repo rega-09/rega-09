@@ -1,6 +1,8 @@
 # Hi 👋, I'm Rahul
 
-
+<p align="center">
+  <img src="./welcome.gif" alt="Welcome to Rahul's GitHub" width="100%">
+</p>
 > *Building intelligent systems, one model at a time.* 🤖
 
 ---
